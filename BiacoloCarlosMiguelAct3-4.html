@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Personal Profile &amp; Preferences</title>
+<style>
+  :root {
+    --ink: #23262b;
+    --paper: #faf8f3;
+    --line: #d8d2c4;
+    --accent: #3d5a80;
+    --accent-soft: #e8edf3;
+  }
+
+* { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: #8AB1FF;
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.5;
+  }
+
+  header {
+    padding: 2rem 1.5rem;
+    border-bottom: 3px solid var(--ink);
+    text-align: center;
+  }
+
+  header h1 {
+    margin: 0 0 0.25rem;
+    font-size: 2rem;
+    letter-spacing: 0.02em;
+  }
+
+  header p {
+    margin: 0;
+    font-style: italic;
+    color: #5a5f66;
+  }
+
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+    margin: 2rem 0 0.75rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid var(--accent);
+    color: var(--accent);
+  }
+
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+
+  th, td {
+    text-align: left;
+    padding: 0.6rem 0.9rem;
+    border: 1px solid var(--line);
+  }
+
+  th {
+    width: 35%;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: bold;
+  }
+
+ 
+  .form-group {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+
+  .field {
+    margin-bottom: 1rem;
+  }
+
+  .field:last-child {
+    margin-bottom: 0;
+  }
+
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  select,
+  textarea {
+    width: 100%;
+    padding: 0.5rem 0.6rem;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--paper);
+  }
+
+  textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+
+  small.hint {
+    display: block;
+    color: #777;
+    margin-top: 0.2rem;
+    font-size: 0.8rem;
+  }
+
+  button {
+    margin-top: 1.25rem;
+    padding: 0.6rem 1.4rem;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #2f4867;
+  }
+
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 3px solid var(--ink);
+    font-size: 0.9rem;
+    color: #5a5f66;
+  }
+
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>My Profile &amp; Preferences</h1>
+    <p>Welcome to my Personal Profile</p>
+  </header>
+
+  <main>
+
+    <h2 class="section-title">Basic Profile</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <td>Carlos Miguel Biacolo</td>
+      </tr>
+      <tr>
+        <th>Age</th>
+        <td>19</td>
+      </tr>
+      <tr>
+        <th>Email</th>
+        <td>migsjavierbiacolo@gmail.com</td>
+      </tr>
+      <tr>
+        <th>Favorite Subject</th>
+        <td>IT Elective 1</td>
+      </tr>
+    </table>
+
+
+    <h2 class="section-title">Tell Us About Yourself</h2>
+    <div class="form-group">
+      <form>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name">
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+        </div>
+
+        <div class="field">
+          <label for="favorite">Favorite Color or Hobby</label>
+          <select id="favorite" name="favorite">
+            <option value="">-- Please choose --</option>
+            <option value="reading">Reading</option>
+            <option value="gaming">Gaming</option>
+            <option value="painting">Painting</option>
+            <option value="hiking">Hiking</option>
+            <option value="blue">Blue</option>
+            <option value="red">Red</option>
+            <option value="pink">Pink</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="bio">Short Bio</label>
+          <textarea id="bio" name="bio" placeholder="Write a few sentences about yourself..."></textarea>
+          <small class="hint">Keep it under 200 characters.</small>
+        </div>
+
+        <button type="submit">Save Preferences</button>
+      </form>
+    </div>
+
+  </main>
+
+ 
+  <footer>
+  <p>Visit my <a href="https://www.youtube.com/@miguelph5158">Youtube</a></p>
+ <p>Made with &hearts; and a little &euro; budget by Miguel &mdash; &copy; 2026</p>
+  </footer>
+
+</body>
+</html>
